@@ -1,4 +1,5 @@
 # Paul 
+Learning how to work with the android framework and kotlin was a bit rough at the star, but it got better in the end. Finding the right way to write the drawing activity was really interresting. In the future, I must focus on learning how to write better tests.
 
 # Michael 
 

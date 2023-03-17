@@ -2,6 +2,7 @@
 Learning how to work with the android framework and kotlin was a bit rough at the star, but it got better in the end. Finding the right way to write the drawing activity was really interesting. In the future, I must focus on learning how to write better tests.
 
 # Michael 
+Everything went pretty much as planned for this sprint. I learned how to use Firebase Real Time Database which I used for the chat. Initially I wanted to provide an interface for testing the database but It was too complicated to incorporate the full api of Firebase. Instead, I installed the Firebase emulator and everything was much easier for testing. the chat isn't graphically perfect, but this can be improved in future sprints. 
 
 # Danny
 My task was to implement the settings and soundtrack. The main difficulty I encountered was that the background music service I was designing had to be instantiated since the beginning of the launch of the app, which caused many crashes and issues. 

@@ -3,6 +3,9 @@
 # Michael 
 
 # Danny
+The main difficulty I encountered was that the background music service I was designing had to be instantiated since the beginning of the launch of the app, which caused many crashes and issues. 
+
+However, these were eventually overcome, everything ended well and the settings menu and soundtrack are now functional. This sprint helped me to familiarise myself with the basics of Jetpack Compose which I now prefer to directly manipulating xml files
 
 # David 
 

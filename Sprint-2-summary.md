@@ -1,5 +1,5 @@
 # Paul 
-Learning how to work with the android framework and kotlin was a bit rough at the star, but it got better in the end. Finding the right way to write the drawing activity was really interresting. In the future, I must focus on learning how to write better tests.
+Learning how to work with the android framework and kotlin was a bit rough at the star, but it got better in the end. Finding the right way to write the drawing activity was really interesting. In the future, I must focus on learning how to write better tests.
 
 # Michael 
 
@@ -10,9 +10,11 @@ However, these were eventually overcome, everything ended well and the settings 
 
 # David 
 
+I tried to use dagger hilt to use dependency for testing but it end ups not working and I lost a lot of time for nothing. I wrote a audio recording that can record a mic, but I can not do testing on the CI because I don't know to change right permission during testing on the continuous integration. I figure out agora would be the easiest to the set video call between players. I wrote a login Activity but the delete button does not seems to work and I need dependencies for testing I should just use intends extras for now.
 # Clara
 I didn't encounter any major problems during this sprint. Mainly because my tasks were either uncomplicated or very similar to the one already done by Michael on which I was able to base myself. I mostly wasted time solving small problems whose source I didn't understand.
 
 But this first sprint also helped me manage Android Studio and its features, which I think will be useful to me later. 
 
 # Overall team 
+We have stand up meeting every week to coordinate each other and we communicate daily on telegram.

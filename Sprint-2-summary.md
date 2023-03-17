@@ -19,3 +19,7 @@ But this first sprint also helped me manage Android Studio and its features, whi
 
 # Overall team 
 We have stand up meeting every week to coordinate each other and we communicate daily on telegram.
+
+We implemented almost all of the user stories we had assigned to this sprint, and we believe the remaining ones are still high-priority and should stay.
+
+Our time estimates are getting better, however David should write his tests earlier in case the is problem on with the CI.

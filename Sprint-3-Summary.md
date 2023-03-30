@@ -16,3 +16,4 @@ If there is one thing I learned this sprint is that I tend to underestimate task
 
 
 # Overall Team
+In general this sprint seems to have gone rather well with most of us managing to complete all our tasks and merging them with the main branch. As before, we continued to have standup meetings every week and made sure that everybody was making progress and that nobody was stuck.

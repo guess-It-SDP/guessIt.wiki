@@ -1,5 +1,6 @@
 # Paul 
-
+This sprint I think that I underestimated a bit the time that I needed for my tasks. However, I managed to finish them all in time.
+What took me the most time was to add the color picking feature, but I found a nice library for this. I also had an issue with testing the sending of drawings to Firebase: I wrote a test that works locally on my computer but fails on the CI for some reason. This is a problem as I had to remove the test to merge my pull request. I'll have to work on this next sprint so that this test can be re-implemented.
 
 # Michael 
 

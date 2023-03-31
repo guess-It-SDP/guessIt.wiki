@@ -11,6 +11,7 @@ Figuring out how to send data to the firebase and organising it in the right way
 If there is one thing I learned this sprint is that I tend to underestimate tasks and then spend much more time than I should working on them, therefore my takeaway is that I should be less ambitious when I am assigning tasks to myself.
 
 # David
+I wrote the videoChat app and it is functionnal and test 60% but not merge because it is from a tutorial and I don't know if we are allow to push to the main. I wrote a offline game wordle, 100% test coverage and it was working until yesterday or the day before on the CI but one graddle feature has been deprecated and it doesn't pass the CI anymore. I tried to use mockk to write better test with injections but it was working but I found a workaround on stackOVerflow. 
 
 
 # Clara

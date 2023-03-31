@@ -3,7 +3,7 @@ This sprint I think that I underestimated a bit the time that I needed for my ta
 What took me the most time was to add the color picking feature, but I found a nice library for this. I also had an issue with testing the sending of drawings to Firebase: I wrote a test that works locally on my computer but fails on the CI for some reason. This is a problem as I had to remove the test to merge my pull request. I'll have to work on this next sprint so that this test can be re-implemented.
 
 # Michael 
-
+Everything went pretty smoothly for this sprint. At first I was afraid that I would not have enough work to do during these two weeks. However I choosed to implement my features with a more sophisticated UI which took me more time than expected. I also ran into some unexpected small issues that currently makes the activity transitionning animation inconsistent with the rest of the app. This can be fixed in future sprints but since it is not a core functionnality, it is not a priority for the moment.
 
 # Danny
 Figuring out how to send data to the firebase and organising it in the right way was rather straightforward, thanks to what my teammates did last sprint. However, I spent a lot of time learning how to access data on the firebase and send it to the app, which, in my opinion, is done in a rather unintuitive way and has many constraints which caused a number of issues.

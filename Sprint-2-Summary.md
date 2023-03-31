@@ -14,7 +14,9 @@ If there is one thing I learned this sprint is that I tend to underestimate task
 
 
 # Clara
+With Michael, we have a lot of depedencies between our task wich raised some problems in schedule. But we finally succeed to finish our tasks. However, trying to have this in the future will be a good idea.
 
+Also, I underestimated one task wich I tought will be quick, and was relly not. But I think I estimated well my other tasks. 
 
 # Overall Team
 In general this sprint seems to have gone rather well with most of us managing to complete all our tasks and merging them with the main branch. As before, we continued to have standup meetings every week and made sure that everybody was making progress and that nobody was stuck.

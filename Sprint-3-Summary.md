@@ -1,4 +1,5 @@
 # Paul
+I didn't write much code this sprint but ended up doing all my tasks. I guess the difficulty was in finding out how to do what I had planned. Otherwise I felt a bit overwhelmed because I started working on this sprint too late, it's something I'll try not to reproduce.
 
 # Michael
 

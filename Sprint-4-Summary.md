@@ -10,6 +10,7 @@ For me this sprint went all right. Now that the core of the app is in place, bro
 # David
 
 # Clara
+I mostly spent time trying to block the background when the keyboard is open. I tried lots of different things, searched on stackoverflow or elsewhere. I didn't manage to do what I wanted: the user experience is better but not perfect and we will have to continue working on it in the next sprint. Wich was quite disappointing. My other tasks went well, and I finally kept to the time I assigned them.
 
 # Overall Team 
 The sprint went well for the team. We only had one meeting this time because we didn't feel like we needed to discuss anything during the first week of the sprint. Even though Paul didn't manage to finish his tasks, the rest of the team added enough features for the demo to be interesting.

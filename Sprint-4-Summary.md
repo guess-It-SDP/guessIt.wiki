@@ -11,8 +11,6 @@ For me this sprint went all right. Now that the core of the app is in place, bro
 # David
 I added a vertical small video screen on the left game so people can have a video conversation while playing the game. I tried to do it honrizontal on top of the game but it wasn't working properly. I spent time less than than expected on editing the video screen. So I changed AudioRecordingActivity so it change the cached audio file to the database so we can later have a general chat where people can send voiceNotes and decide who is hosting and who is joining futures games. I also added a branch di with the dependencies to use DaggerHilt and some test using it.
 
-so I add
-
 # Clara
 I mostly spent time trying to block the background when the keyboard is open. I tried lots of different things, searched on stackoverflow or elsewhere. I didn't manage to do what I wanted: the user experience is better but not perfect and we will have to continue working on it in the next sprint. Wich was quite disappointing. My other tasks went well, and I finally kept to the time I assigned them.
 

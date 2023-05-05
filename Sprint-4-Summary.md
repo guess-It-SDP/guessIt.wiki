@@ -1,4 +1,6 @@
 # Paul
+This sprint was terrible for me, as I didn't manage to merge any code. I think I underestimated the time I needed to debug my code and prefered not to push any buggy code and risk breaking the rest of the game. I'll have to finish my tasks in the next sprint.
+Otherwise I managed to do more reviews than what I usually do.
 
 # Michael
 
@@ -10,3 +12,4 @@ For me this sprint went all right. Now that the core of the app is in place, bro
 # Clara
 
 # Overall Team 
+The sprint went well for the team. We only had one meeting this time because we didn't feel like we needed to discuss anything during the first week of the sprint. Even though Paul didn't manage to finish his tasks, the rest of the team added enough features for the review to be interesting.

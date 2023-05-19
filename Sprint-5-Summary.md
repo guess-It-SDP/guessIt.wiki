@@ -4,6 +4,7 @@ This sprint went well for me. I managed to do all my tasks. The most challenging
 # Michael
 
 # Danny
+Everything was all right for me this sprint and I have nothing of note to report. The only strange thing that happened is that for some reason the CI refused my tests for three hours straight for no reason, but that was the only "major" issue I experienced.
 
 # David
 

@@ -14,3 +14,4 @@ Day 450, I added a FaceDetectionActivity to be able to add visual effect on face
 This sprint was quite frustating for me. I spent hours without succeeding to make one of my task, and when I finally decided to just start again from the beginning, I fixed everything in one hour (but I am happy whith the final result of the Share Recap Activity). So at the end, I did not merge evrything I made and didn't do all my tasks because I already had spent the time that I had set for all my tasks. 
 
 # Overall Team
+Overall the team communicated well enough to keep everything coherent. No major issues to be reported.

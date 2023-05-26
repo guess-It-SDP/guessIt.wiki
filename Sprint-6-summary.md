@@ -1,6 +1,7 @@
 # Paul
 
 # Michael
+This sprint went well and my task took less time than expected. I therefore took some time to help with other tasks that were problematic, mainly to debug the main game cycle and the game recaps.
 
 # Danny
 

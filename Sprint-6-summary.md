@@ -1,4 +1,5 @@
 # Paul
+This sprint was probably the hardest, as we had to finish fixing all the bugs and polishing the game. We worked a lot together which helped us in the debugging process. I personnaly managed to do my tasks.
 
 # Michael
 This sprint went well and my task took less time than expected. I therefore took some time to help with other tasks that were problematic, mainly to debug the main game cycle and the game recaps.
